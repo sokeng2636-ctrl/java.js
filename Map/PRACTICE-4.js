@@ -3,5 +3,6 @@
 // Expected output: [false, true, true, false]
 
 const ages = [12, 18, 25, 16];
-
+const age = ages.map(num => num >= 18 );
+console.log(age);
 // Your code here

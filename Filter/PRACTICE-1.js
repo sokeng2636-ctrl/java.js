@@ -3,5 +3,7 @@
 // Expected output: [12, 130, 44]
 
 const numbers = [5, 12, 8, 130, 44];
+const result = numbers.filter(num => num >10 );
 
-// Your code here
+console.log(result);
+// Your code her

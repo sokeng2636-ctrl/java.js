@@ -12,5 +12,7 @@ const products = [
   { name: "Tablet", price: 750, stock: 10 },
   { name: "Monitor", price: 300, stock: 3 }
 ];
+const pro = products.filter(pr => pr.price < 800 && pr.stock);
+console.log(pro);
 
 // Your code here

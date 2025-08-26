@@ -4,5 +4,7 @@
 // Hint: Use startsWith to find the fruit's name starting letter
 
 const fruits = ['apple', 'banana', 'cherry', 'date'];
+const letter = fruits.find(fruit => fruit.startsWith('c'));
+console.log(letter);
 
 // Your code here

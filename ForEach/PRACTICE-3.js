@@ -5,5 +5,7 @@
 //  Index 1: banana
 //  Index 2: cherry
 const fruits = ["apple", "banana", "cherry"];
-
+const index = fruits.forEach((fruit,index)=>{
+    console.log(`Index ${index}:  ${fruit}`);
+});
 // Your code here

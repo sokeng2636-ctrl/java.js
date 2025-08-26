@@ -7,5 +7,7 @@ const fruits = [
   { name: 'banana', color: 'yellow' },
   { name: 'cherry', color: 'red' }
 ];
+const names = fruits.find(fruit => fruit.name === 'banana');
+console.log(names);
 
 // Your code here

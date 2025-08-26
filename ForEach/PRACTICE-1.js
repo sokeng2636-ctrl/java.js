@@ -3,5 +3,8 @@
 // Expected output in console: 2 4 6 8
 
 const numbers = [1, 2, 3, 4];
+const multiplied = numbers.forEach(num =>{
+    console.log(num * 2);
+});
 
 // Your code here

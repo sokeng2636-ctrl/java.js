@@ -3,5 +3,6 @@
 // Expected output: [10, 30, 50]
 
 const numbers = [10, 20, 30, 40, 50];
-
+const index = numbers.filter((num, index) => index % 2 === 0);
+console.log(index);
 // Your code here

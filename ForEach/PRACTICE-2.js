@@ -3,5 +3,8 @@
 // Expected output: [1, 4, 9]
 
 const numbers = [1, 2, 3];
+const squares = numbers.forEach(num =>{
+    console.log(num * num);
+});
 
 // Your code here

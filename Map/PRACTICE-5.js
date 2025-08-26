@@ -7,5 +7,9 @@ const products = [
   { name: "Phone", price: 500 },
   { name: "Tablet", price: 750 }
 ];
+const a = products.map((product) =>{
+  return `${product.name}: $${product.price}`;
+})
+console.log(a);
 
 // Your code here

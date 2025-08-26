@@ -7,5 +7,7 @@ const products = [
   { name: "Phone", price: 500, stock: 0 },
   { name: "Tablet", price: 750, stock: 10 }
 ];
+const prince = products.find(product => product.price < 800 && product.stock);
+console.log(prince);
 
 // Your code here

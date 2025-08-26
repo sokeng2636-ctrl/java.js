@@ -7,5 +7,8 @@ const users = [
   { name: "Bob", age: 30 },
   { name: "Charlie", age: 20 }
 ];
+const a = users.map(array => array.name);
+console.log(a);
+
 
 // Your code here

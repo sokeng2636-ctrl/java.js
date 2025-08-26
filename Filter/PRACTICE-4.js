@@ -11,5 +11,8 @@ const users = [
   { name: "Bob", active: false },
   { name: "Charlie", active: true }
 ];
+const true1 = users.filter(User => User.active === true);
+console.log(true1);
+
 
 // Your code here
